@@ -5,6 +5,11 @@
   "reason": "no push in 1-2 years"
  },
  {
+  "repo": "Tencent-Hunyuan/Hunyuan-GameCraft-1.0",
+  "pushed_at": "2025-11-28T07:05:10Z",
+  "reason": "no push in 1-2 years"
+ },
+ {
   "repo": "Tencent-Hunyuan/HunyuanImage-2.1",
   "pushed_at": "2025-10-14T06:38:42Z",
   "reason": "no push in 1-2 years"
@@ -26,7 +31,7 @@
  },
  {
   "repo": "RVC-Boss/GPT-SoVITS",
-  "stars": 61,
+  "stars": 74,
   "reason": "<100 stars"
  },
  {
