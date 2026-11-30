@@ -429,7 +429,8 @@
  },
  "VAST-AI-Research/TripoSR": {
   "screenshot": "screenshots/vast-ai-research-triposr.jpg",
-  "source": "https://raw.githubusercontent.com/VAST-AI-Research/TripoSR/main/figures/teaser800.gif"
+  "source": "https://raw.githubusercontent.com/VAST-AI-Research/TripoSR/main/figures/teaser800.gif",
+  "homepage_status": 200
  },
  "JannisX11/blockbench": {
   "homepage_status": 200,
@@ -1154,5 +1155,15 @@
  "0xShug0/audio.cpp": {
   "screenshot": "screenshots/0xshug0-audio-cpp.jpg",
   "source": "https://raw.githubusercontent.com/0xShug0/audio.cpp/main/assets/figure/technology_cloud_v1.png"
+ },
+ "ACE-Music/ACE-Step-1.5": {
+  "homepage_status": 200,
+  "screenshot": "screenshots/ace-music-ace-step-1-5.jpg",
+  "source": "https://raw.githubusercontent.com/ACE-Music/ACE-Step-1.5/main/assets/star.gif"
+ },
+ "ACE-Music/ACE-Step": {
+  "homepage_status": 404,
+  "screenshot": "screenshots/ace-music-ace-step.jpg",
+  "source": "https://raw.githubusercontent.com/ACE-Music/ACE-Step/main/assets/cpu_offload_performance.png"
  }
 }
